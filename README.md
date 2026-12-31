@@ -1,4 +1,4 @@
-# Reacher — ClickPost Market Research
+# Reacher —  Market Research
 
 Reacher is a local research app for collecting public information about ClickPost and competitors, saving evidence-backed research runs, and reopening cited reports. The app combines the official [Agent Reach CLI](https://github.com/Panniantong/Agent-Reach) public web-search channel with Wikipedia as a fallback. Agent Reach finds sources; Reacher organizes the brief, evidence, status, history, and report.
 
